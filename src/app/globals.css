@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+:root {
+  --background: #FCFBF7;
+  --foreground: #2C2520;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-serif: var(--font-playfair);
+  --font-sans: var(--font-outfit);
+  --color-saffron: #F1A13C;
+  --color-saffron-dark: #D37A0C;
+  --color-cream: #FAF6EE;
+  --color-cream-light: #FCFBF7;
+  --color-pastel-pink: #FDF2F4;
+  --color-cacao: #2C2520;
+  --color-cacao-light: #5A4F46;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-outfit), sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-playfair), serif;
+}
+
+/* Custom Drips, Waves and Floats */
+@keyframes float-slow {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-15px) rotate(5deg);
+  }
+}
+
+@keyframes float-reverse {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(12px) rotate(-7deg);
+  }
+}
+
+.animate-float-1 {
+  animation: float-slow 6s ease-in-out infinite;
+}
+
+.animate-float-2 {
+  animation: float-reverse 8s ease-in-out infinite;
+}
+
+.animate-float-3 {
+  animation: float-slow 7s ease-in-out infinite 1.5s;
+}
+
+.animate-float-4 {
+  animation: float-reverse 9s ease-in-out infinite 2s;
+}
+
+/* Custom premium scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FCFBF7;
+}
+::-webkit-scrollbar-thumb {
+  background: #F1A13C;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D37A0C;
+}
+
